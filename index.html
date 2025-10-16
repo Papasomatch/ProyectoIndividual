@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas Avanzada</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mi Lista de Tareas 📝</h1>
+        
+        <div id="counter">
+            Tienes <span id="pendingCount">3</span> tareas pendientes.
+        </div>
+        
+        <div id="feedback-message"></div>
+
+        <div class="input-container">
+            <select id="priorityInput">
+                <option value="baja">Baja </option>
+                <option value="media" selected>Media </option>
+                <option value="alta">Alta </option>
+            </select>
+            
+            <input type="text" id="taskInput" placeholder="Añadir nueva tarea...">
+            <button id="addButton">Añadir</button>
+        </div>
+
+        <ul id="taskList">
+            </ul>
+        
+        <button id="clearAllButton">Limpiar Todas las Tareas</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
